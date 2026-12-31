@@ -1,0 +1,793 @@
+/* Support statistics */
+
+.support-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 35px;
+}
+
+.support-stat {
+  min-width: 0;
+  padding: 25px 0;
+  border-top: 1px solid var(--line);
+}
+
+.support-stat strong {
+  display: block;
+  font-family: var(--display);
+  font-size: 58px;
+  font-weight: 600;
+  letter-spacing: -.07em;
+  line-height: 1.1;
+}
+
+.support-stat strong span {
+  color: var(--sage);
+}
+
+.support-stat p {
+  max-width: 190px;
+  margin: 10px 0 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+
+/* Support services */
+
+.support-service-list {
+  border-top: 1px solid var(--line);
+}
+
+.support-service {
+  display: grid;
+  grid-template-columns: 65px minmax(0, 1fr);
+  gap: 25px;
+  padding: 32px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.support-service-number {
+  color: var(--sage-dark);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.support-service h3 {
+  margin-bottom: 10px;
+  font-family: var(--display);
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: -.04em;
+}
+
+.support-service p {
+  max-width: 610px;
+  margin-bottom: 0;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.support-service-tags {
+  display: block;
+  margin-top: 15px;
+  color: var(--sage-dark);
+  font-size: 11px;
+  letter-spacing: .04em;
+  line-height: 1.7;
+}
+
+
+/* Support process */
+
+.support-approach-intro {
+  max-width: 580px;
+  margin-bottom: 40px;
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.support-process {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.support-process-step {
+  min-width: 0;
+  padding-top: 20px;
+  border-top: 1px solid #d8ddd2;
+}
+
+.support-process-step > span {
+  color: var(--sage-dark);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.support-process-step h3 {
+  margin: 22px 0 10px;
+  font-family: var(--display);
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.support-process-step p {
+  margin-bottom: 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+
+/* Support takeaway */
+
+.support-takeaway {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  margin-top: 45px;
+  padding: 30px;
+  background: var(--soft);
+}
+
+.support-takeaway span {
+  color: var(--sage-dark);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .14em;
+}
+
+.support-takeaway strong {
+  max-width: 600px;
+  font-family: var(--display);
+  font-size: clamp(22px, 3vw, 32px);
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: -.04em;
+}
+
+.support-skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.support-skills span {
+  padding: 11px 16px;
+  border: 1px solid var(--line);
+  border-radius: 30px;
+  color: #555;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+
+@media (max-width: 900px) {
+  .support-stats {
+    gap: 22px;
+  }
+
+  .support-stat strong {
+    font-size: 48px;
+  }
+
+  .support-process {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px 24px;
+  }
+}
+
+@media (max-width: 600px) {
+  .support-stats {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
+
+  .support-stat {
+    padding: 20px 0;
+  }
+
+  .support-stat strong {
+    font-size: 48px;
+  }
+
+  .support-stat p {
+    max-width: none;
+  }
+
+  .support-service {
+    grid-template-columns: 35px minmax(0, 1fr);
+    gap: 15px;
+    padding: 25px 0;
+  }
+
+  .support-service h3 {
+    font-size: 19px;
+  }
+
+  .support-service p {
+    font-size: 13px;
+  }
+
+  .support-process {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 25px;
+  }
+
+  .support-process-step h3 {
+    margin-top: 15px;
+  }
+
+  .support-takeaway {
+    padding: 24px 20px;
+  }
+
+  .support-skills {
+    gap: 9px;
+  }
+
+  .support-skills span {
+    padding: 9px 13px;
+    font-size: 11px;
+  }
+}
+
+@media (max-width: 420px) {
+  .support-takeaway {
+    padding: 22px 17px;
+  }
+}
+
+/* =========================================
+   TECHNOLOGY SUPPORT PAGE
+========================================= */
+
+/* =========================================
+   HERO
+========================================= */
+
+.technology-page .case-hero-top {
+  align-items: end;
+}
+
+.technology-page .case-hero-top h1 {
+  max-width: 700px;
+}
+
+.technology-page .case-hero-description {
+  max-width: 390px;
+}
+
+.technology-hero-caption {
+  margin-top: 24px;
+  color: var(--sage-dark);
+  font-size: 10px;
+  line-height: 1.7;
+  letter-spacing: .1em;
+}
+
+/* =========================================
+   HERO VISUAL
+========================================= */
+
+.technology-hero-visual {
+  position: relative;
+  width: 100%;
+  min-height: 380px;
+  margin-top: 55px;
+  padding: 25px 35px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow: hidden;
+  box-sizing: border-box;
+  background: #e9ece5;
+}
+
+.technology-visual-top,
+.technology-visual-bottom {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  color: #68715f;
+  font-size: 9px;
+  font-weight: 600;
+  line-height: 1.6;
+  letter-spacing: .12em;
+}
+
+.technology-visual-main {
+  position: relative;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  min-height: 275px;
+  padding: 25px 0;
+}
+
+.technology-visual-copy {
+  position: relative;
+  z-index: 1;
+  max-width: 75%;
+}
+
+.technology-visual-copy > span {
+  color: var(--sage-dark);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: .15em;
+}
+
+.technology-visual-copy h2 {
+  margin: 18px 0;
+  color: var(--ink);
+  font-family: var(--display);
+  font-size: clamp(42px, 7vw, 76px);
+  font-weight: 600;
+  line-height: 1.02;
+  letter-spacing: -.07em;
+}
+
+.technology-visual-copy p {
+  color: #68715f;
+  font-size: 9px;
+  line-height: 1.7;
+  letter-spacing: .13em;
+}
+
+.technology-visual-index {
+  position: absolute;
+  right: 5px;
+  bottom: -45px;
+  color: rgba(89, 100, 81, .09);
+  font-family: var(--display);
+  font-size: clamp(160px, 28vw, 300px);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -.1em;
+  pointer-events: none;
+}
+
+.technology-visual-bottom {
+  padding-top: 17px;
+  border-top: 1px solid rgba(89, 100, 81, .2);
+}
+
+/* =========================================
+   STATISTICS
+========================================= */
+
+.technology-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 35px;
+}
+
+.technology-stat {
+  min-width: 0;
+  padding: 20px 0;
+  border-top: 1px solid var(--line);
+}
+
+.technology-stat strong {
+  display: block;
+  font-family: var(--display);
+  font-size: clamp(42px, 5vw, 60px);
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: -.07em;
+}
+
+.technology-stat strong span {
+  color: var(--sage);
+}
+
+.technology-stat p {
+  max-width: 180px;
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.technology-stat-note {
+  margin-top: 25px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+/* =========================================
+   WORK AREAS
+========================================= */
+
+.technology-work-list {
+  border-top: 1px solid var(--line);
+}
+
+.technology-work-item {
+  display: grid;
+  grid-template-columns: 60px minmax(0, 1fr);
+  gap: 20px;
+  padding: 30px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.technology-work-number {
+  color: var(--sage-dark);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.technology-work-item h3 {
+  margin: 0 0 10px;
+  font-family: var(--display);
+  font-size: 22px;
+  font-weight: 600;
+  line-height: 1.35;
+  letter-spacing: -.04em;
+}
+
+.technology-work-item p {
+  max-width: 620px;
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.technology-work-item div > span {
+  display: block;
+  margin-top: 15px;
+  color: var(--sage-dark);
+  font-size: 9px;
+  line-height: 1.7;
+  letter-spacing: .11em;
+}
+
+/* =========================================
+   APPROACH
+========================================= */
+
+.technology-approach-intro {
+  max-width: 620px;
+  margin-bottom: 40px;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+.technology-approach {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 25px;
+}
+
+.technology-approach > div {
+  min-width: 0;
+  padding-top: 20px;
+  border-top: 1px solid #d8ddd2;
+}
+
+.technology-approach > div > span {
+  color: var(--sage-dark);
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.technology-approach h3 {
+  margin: 20px 0 10px;
+  font-family: var(--display);
+  font-size: 19px;
+  font-weight: 600;
+  line-height: 1.35;
+}
+
+.technology-approach p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+/* =========================================
+   TAKEAWAY
+========================================= */
+
+.technology-takeaway {
+  margin-top: 40px;
+  padding: 30px;
+  background: var(--soft);
+}
+
+.technology-takeaway span {
+  color: var(--sage-dark);
+  font-size: 9px;
+  font-weight: 600;
+  letter-spacing: .14em;
+}
+
+.technology-takeaway h3 {
+  max-width: 650px;
+  margin: 18px 0 0;
+  font-family: var(--display);
+  font-size: clamp(23px, 3vw, 32px);
+  font-weight: 500;
+  line-height: 1.4;
+  letter-spacing: -.04em;
+}
+
+/* =========================================
+   SKILLS
+========================================= */
+
+.technology-skills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.technology-skills span {
+  padding: 10px 15px;
+  border: 1px solid var(--line);
+  border-radius: 30px;
+  color: #555;
+  font-size: 12px;
+  line-height: 1.5;
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 900px) {
+
+  .technology-page .case-hero-top {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .technology-page .case-hero-description {
+    max-width: 550px;
+  }
+
+  .technology-hero-visual {
+    min-height: 340px;
+    margin-top: 40px;
+    padding: 25px;
+  }
+
+  .technology-visual-main {
+    min-height: 240px;
+  }
+
+  .technology-visual-copy {
+    max-width: 85%;
+  }
+
+  .technology-approach {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 30px;
+    row-gap: 35px;
+  }
+
+  .technology-stats {
+    gap: 22px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+  .technology-hero-caption {
+    margin-top: 17px;
+    font-size: 9px;
+  }
+
+  .technology-hero-visual {
+    min-height: 290px;
+    margin-top: 32px;
+    padding: 20px;
+  }
+
+  .technology-visual-top,
+  .technology-visual-bottom {
+    gap: 10px;
+    font-size: 8px;
+    letter-spacing: .08em;
+  }
+
+  .technology-visual-main {
+    min-height: 200px;
+    padding: 20px 0;
+  }
+
+  .technology-visual-copy {
+    max-width: 90%;
+  }
+
+  .technology-visual-copy > span {
+    font-size: 9px;
+  }
+
+  .technology-visual-copy h2 {
+    margin: 15px 0;
+    font-size: clamp(36px, 9vw, 48px);
+  }
+
+  .technology-visual-copy p {
+    font-size: 8px;
+    letter-spacing: .08em;
+  }
+
+  .technology-visual-index {
+    right: -5px;
+    bottom: -25px;
+    font-size: 170px;
+  }
+
+  .technology-visual-bottom {
+    padding-top: 13px;
+  }
+
+  /* Statistics */
+
+  .technology-stats {
+    grid-template-columns: 1fr;
+    gap: 5px;
+  }
+
+  .technology-stat {
+    padding: 17px 0;
+  }
+
+  .technology-stat strong {
+    font-size: 48px;
+  }
+
+  .technology-stat p {
+    max-width: 280px;
+    font-size: 13px;
+  }
+
+  .technology-stat-note {
+    margin-top: 15px;
+    font-size: 11px;
+  }
+
+  /* Work areas */
+
+  .technology-work-item {
+    grid-template-columns: 35px minmax(0, 1fr);
+    gap: 12px;
+    padding: 24px 0;
+  }
+
+  .technology-work-item h3 {
+    font-size: 19px;
+  }
+
+  .technology-work-item p {
+    font-size: 13px;
+    line-height: 1.8;
+  }
+
+  /* Approach */
+
+  .technology-approach-intro {
+    margin-bottom: 30px;
+    font-size: 14px;
+  }
+
+  .technology-approach {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 28px 20px;
+  }
+
+  .technology-approach h3 {
+    margin-top: 15px;
+    font-size: 17px;
+  }
+
+  .technology-approach p {
+    font-size: 12px;
+  }
+
+  /* Takeaway */
+
+  .technology-takeaway {
+    margin-top: 30px;
+    padding: 24px;
+  }
+
+  .technology-takeaway h3 {
+    font-size: 23px;
+  }
+
+  /* Skills */
+
+  .technology-skills {
+    gap: 8px;
+  }
+
+  .technology-skills span {
+    padding: 8px 12px;
+    font-size: 11px;
+  }
+}
+
+/* =========================================
+   SMALL PHONES
+========================================= */
+
+@media (max-width: 420px) {
+
+  .technology-hero-visual {
+    min-height: 270px;
+    padding: 17px;
+  }
+
+  .technology-visual-top,
+  .technology-visual-bottom {
+    font-size: 7px;
+  }
+
+  .technology-visual-main {
+    min-height: 185px;
+  }
+
+  .technology-visual-copy h2 {
+    font-size: 37px;
+  }
+
+  .technology-visual-index {
+    font-size: 145px;
+  }
+
+  .technology-approach {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .technology-work-item {
+    grid-template-columns: 28px minmax(0, 1fr);
+    gap: 10px;
+  }
+
+  .technology-takeaway {
+    padding: 21px;
+  }
+
+  .technology-takeaway h3 {
+    font-size: 21px;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .technology-page *,
+  .technology-page *::before,
+  .technology-page *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}
+
+
+

@@ -1,0 +1,812 @@
+
+/* =========================================
+   PHOTOGRAPHY PAGE
+========================================= */
+
+.photography-page {
+  --photo-sage: #87917d;
+  --photo-deep: #596451;
+  overflow-x: hidden;
+}
+
+.photography-page em {
+  color: var(--photo-deep);
+  font-style: normal;
+}
+
+.photography-page .section-shell {
+  width: min(1160px, calc(100% - 64px));
+  margin-inline: auto;
+}
+
+.photo-eyebrow {
+  color: var(--photo-deep);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+
+/* =========================================
+   HERO
+========================================= */
+
+.photo-hero {
+  padding-block: 90px 100px;
+}
+
+.photo-hero-heading {
+  max-width: 760px;
+  margin-bottom: 55px;
+}
+
+.photo-hero h1 {
+  font: 700 clamp(58px, 8vw, 100px)/.98 var(--display);
+  letter-spacing: -.075em;
+  margin: 24px 0 25px;
+}
+
+.photo-hero-intro {
+  max-width: 550px;
+  font: 600 20px/1.5 var(--display);
+  margin-bottom: 12px;
+}
+
+.photo-hero-description {
+  max-width: 580px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+
+/* HERO PHOTO BOARD */
+
+.photo-hero-board {
+  position: relative;
+  min-height: 490px;
+  background: #f0f1ed;
+  padding: 35px 8%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.photo-hero-main {
+  width: 70%;
+  height: 410px;
+  margin: 0;
+  position: relative;
+  overflow: hidden;
+  background: #ddd;
+}
+
+.photo-hero-main img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.photo-hero-main figcaption {
+  position: absolute;
+  bottom: 16px;
+  left: 18px;
+  color: white;
+  font-size: 9px;
+  letter-spacing: 1.2px;
+  text-shadow: 0 1px 8px #0009;
+}
+
+.photo-hero-small {
+  position: absolute;
+  width: 23%;
+  height: 230px;
+  right: 8%;
+  bottom: 12px;
+  margin: 0;
+  padding: 8px;
+  background: white;
+  transform: rotate(5deg);
+  box-shadow: 0 8px 35px #00000012;
+}
+
+.photo-hero-small img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.photo-board-note {
+  position: absolute;
+  top: 25px;
+  right: 7%;
+  color: var(--photo-deep);
+  font: 700 11px/1.3 var(--display);
+  letter-spacing: 1px;
+  transform: rotate(8deg);
+}
+
+.photo-board-note span {
+  color: var(--photo-sage);
+  font-size: 22px;
+}
+
+
+/* =========================================
+   STATEMENT
+========================================= */
+
+.photo-statement {
+  background: #f1f2ee;
+}
+
+.photo-statement-inner {
+  min-height: 145px;
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  align-items: center;
+  gap: 50px;
+}
+
+.photo-statement-inner p {
+  max-width: 760px;
+  margin: 0;
+  font: 500 clamp(17px, 2vw, 23px)/1.55 var(--display);
+}
+
+
+/* =========================================
+   GALLERY SECTION
+========================================= */
+
+.photo-gallery-section {
+  padding-block: 110px;
+}
+
+.photo-section-heading {
+  display: grid;
+  grid-template-columns: 1fr .7fr;
+  align-items: end;
+  gap: 70px;
+  margin-bottom: 55px;
+}
+
+.photo-section-heading h2,
+.perspective-copy h2,
+.photo-connection h2 {
+  font: 650 clamp(42px, 5.4vw, 68px)/1.02 var(--display);
+  letter-spacing: -.065em;
+  margin: 18px 0 0;
+}
+
+.photo-section-heading > p {
+  max-width: 430px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+
+/* THREE-PHOTO GRID */
+
+.photo-gallery {
+  display: grid;
+  grid-template-columns: 1.15fr .85fr;
+  grid-template-rows: 290px 250px;
+  gap: 14px;
+}
+
+.photo-gallery-item {
+  position: relative;
+  overflow: hidden;
+  margin: 0;
+  background: #edeeea;
+}
+
+.photo-gallery-item img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform .6s ease;
+}
+
+.photo-gallery-item:hover img {
+  transform: scale(1.04);
+}
+
+/* First image spans both rows */
+.photo-gallery-large {
+  grid-row: span 2;
+}
+
+
+/* GALLERY FOOTNOTE */
+
+.photo-gallery-footnote {
+  margin-top: 12px;
+  color: #999;
+  font-size: 9px;
+}
+
+
+/* =========================================
+   PERSPECTIVE STUDY
+========================================= */
+
+.perspective-section {
+  background: #f5f5f2;
+  padding-block: 105px;
+}
+
+.perspective-layout {
+  display: grid;
+  grid-template-columns: minmax(0, .82fr) minmax(0, 1.18fr);
+  align-items: center;
+  gap: clamp(35px, 5vw, 80px);
+}
+
+.perspective-copy h2 {
+  margin-bottom: 25px;
+}
+
+.perspective-copy > p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.9;
+  max-width: 440px;
+}
+
+.perspective-copy > p + p {
+  margin-top: 14px;
+}
+
+.perspective-viewer {
+  min-width: 0;
+}
+
+.perspective-gallery {
+  min-width: 0;
+  padding: 0;
+  margin: 0;
+  border: 0;
+  position: relative;
+}
+
+
+/* NATIVE RADIO CONTROLS */
+
+.perspective-sr-only,
+.perspective-gallery > input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+  border: 0;
+}
+
+
+/* PERSPECTIVE NAVIGATION */
+
+.perspective-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  width: fit-content;
+  max-width: 100%;
+  padding: 4px;
+  margin-bottom: 17px;
+  background: #e8ebe4;
+  border-radius: 30px;
+}
+
+.perspective-controls label {
+  flex: 1 0 auto;
+  padding: 10px 16px;
+  text-align: center;
+  border-radius: 24px;
+  color: var(--photo-deep);
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background-color .2s ease, color .2s ease;
+}
+
+.perspective-controls label:hover {
+  background: #dce1d7;
+}
+
+
+/* ACTIVE CONTROL */
+
+#perspective-both:checked ~ .perspective-controls label[for="perspective-both"],
+#perspective-wide:checked ~ .perspective-controls label[for="perspective-wide"],
+#perspective-close:checked ~ .perspective-controls label[for="perspective-close"] {
+  background: var(--photo-deep);
+  color: #fff;
+}
+
+
+/* KEYBOARD FOCUS */
+
+#perspective-both:focus-visible ~ .perspective-controls label[for="perspective-both"],
+#perspective-wide:focus-visible ~ .perspective-controls label[for="perspective-wide"],
+#perspective-close:focus-visible ~ .perspective-controls label[for="perspective-close"] {
+  outline: 2px solid var(--photo-deep);
+  outline-offset: 3px;
+}
+
+
+/* PERSPECTIVE IMAGES */
+
+.perspective-photos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  align-items: start;
+}
+
+.perspective-photo {
+  min-width: 0;
+  margin: 0;
+  animation: perspective-reveal .35s ease both;
+}
+
+.perspective-image {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  background: #e9ece5;
+  border-radius: 3px;
+}
+
+.perspective-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+
+
+/* EXPAND ICON */
+
+.perspective-expand {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border: 1px solid #ffffff70;
+  background: #22251f99;
+  border-radius: 50%;
+  color: white;
+  font-size: 16px;
+  transition: background .2s ease, transform .2s ease;
+}
+
+.perspective-image:hover .perspective-expand,
+.perspective-image:focus-visible .perspective-expand {
+  background: var(--photo-deep);
+  transform: translate(1px, -1px);
+}
+
+.perspective-image:focus-visible {
+  outline: 2px solid var(--photo-deep);
+  outline-offset: 3px;
+}
+
+
+/* IMAGE CAPTIONS */
+
+.perspective-photo figcaption {
+  display: grid;
+  gap: 5px;
+  padding-top: 12px;
+}
+
+.perspective-photo figcaption strong {
+  font: 650 13px/1.4 var(--display);
+  color: var(--ink);
+}
+
+.perspective-photo figcaption span {
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+
+/* VIEW SWITCHING */
+
+#perspective-wide:checked ~ .perspective-photos .perspective-photo-close,
+#perspective-close:checked ~ .perspective-photos .perspective-photo-wide {
+  display: none;
+}
+
+#perspective-wide:checked ~ .perspective-photos,
+#perspective-close:checked ~ .perspective-photos {
+  grid-template-columns: minmax(0, 1fr);
+  min-height: 0;
+}
+
+#perspective-wide:checked ~ .perspective-photos .perspective-photo,
+#perspective-close:checked ~ .perspective-photos .perspective-photo {
+  width: min(100%, 410px);
+  justify-self: center;
+}
+
+
+/* LOCATION */
+
+.perspective-location {
+  margin: 18px 0 0;
+  color: var(--muted);
+  font-size: 10px;
+}
+
+
+/* ANIMATION */
+
+@keyframes perspective-reveal {
+  from {
+    opacity: .45;
+    transform: translateY(4px);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .perspective-photo {
+    animation: none;
+  }
+
+  .perspective-controls label,
+  .perspective-expand {
+    transition: none;
+  }
+}
+
+
+/* =========================================
+   SKILLS
+========================================= */
+
+.photo-skills-section {
+  padding-block: 110px;
+}
+
+.photo-skills-section .photo-section-heading {
+  margin-bottom: 48px;
+}
+
+.photo-skills-list {
+  border-top: 1px solid var(--line);
+}
+
+.photo-skill {
+  display: grid;
+  grid-template-columns: 55px 1fr 200px;
+  align-items: center;
+  gap: 25px;
+  padding: 27px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.photo-skill-number {
+  color: #999;
+  font-size: 10px;
+}
+
+.photo-skill-main h3 {
+  font: 650 22px var(--display);
+  letter-spacing: -.6px;
+  margin: 0 0 7px;
+}
+
+.photo-skill-main p {
+  max-width: 530px;
+  margin: 0;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.photo-skill-tag {
+  justify-self: end;
+  color: var(--photo-deep);
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: .6px;
+}
+
+
+/* =========================================
+   CONNECTION TO WORK
+========================================= */
+
+.photo-connection {
+  background: #22251f;
+  color: white;
+  padding-block: 100px;
+}
+
+.photo-connection-inner {
+  max-width: 800px;
+}
+
+.photo-connection .photo-eyebrow {
+  color: #b6c0aa;
+}
+
+.photo-connection h2 {
+  margin-bottom: 25px;
+}
+
+.photo-connection h2 em {
+  color: #b6c0aa;
+}
+
+.photo-connection p {
+  max-width: 570px;
+  color: #c4c6c0;
+  font-size: 13px;
+  line-height: 1.9;
+}
+
+.photo-work-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 22px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #aeb8a3;
+  color: white;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.photo-work-link span {
+  transition: transform .2s ease;
+}
+
+.photo-work-link:hover span {
+  transform: translate(3px, -3px);
+}
+
+
+/* =========================================
+   FOOTER
+========================================= */
+
+.photography-page .site-footer {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+}
+
+.photography-page .site-footer p {
+  color: #999;
+  font-size: 10px;
+  margin: 0;
+}
+
+.photography-page .site-footer span {
+  margin-left: auto;
+  color: #999;
+  font-size: 10px;
+}
+
+
+/* =========================================
+   RESPONSIVE — TABLET
+========================================= */
+
+@media (max-width: 800px) {
+
+  .photo-hero-board {
+    min-height: 400px;
+  }
+
+  .photo-hero-main {
+    height: 340px;
+  }
+
+  .perspective-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 35px;
+  }
+
+  .perspective-copy > p {
+    max-width: 580px;
+  }
+
+  .perspective-viewer {
+    width: min(100%, 680px);
+  }
+
+  .photo-skill {
+    grid-template-columns: 35px 1fr 150px;
+    gap: 15px;
+  }
+}
+
+
+/* =========================================
+   RESPONSIVE — MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+
+  .photography-page .section-shell {
+    width: min(100% - 40px, 500px);
+  }
+
+
+  /* HERO */
+
+  .photo-hero {
+    padding-block: 65px 70px;
+  }
+
+  .photo-hero h1 {
+    font-size: clamp(52px, 13vw, 75px);
+  }
+
+  .photo-hero-heading {
+    margin-bottom: 35px;
+  }
+
+  .photo-hero-board {
+    min-height: 330px;
+    padding: 20px 5%;
+  }
+
+  .photo-hero-main {
+    width: 85%;
+    height: 280px;
+  }
+
+  .photo-hero-small {
+    width: 28%;
+    height: 150px;
+    right: 0;
+    bottom: 0;
+  }
+
+  .photo-board-note {
+    top: 5px;
+    right: 2%;
+    font-size: 9px;
+  }
+
+
+  /* STATEMENT */
+
+  .photo-statement-inner {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    padding-block: 28px;
+  }
+
+
+  /* GALLERY */
+
+  .photo-gallery-section,
+  .photo-skills-section {
+    padding-block: 80px;
+  }
+
+  .photo-section-heading {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    margin-bottom: 35px;
+  }
+
+  .photo-gallery {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 230px 180px;
+    gap: 9px;
+  }
+
+  .photo-gallery-large {
+    grid-row: span 2;
+  }
+
+  .photo-gallery-item figcaption {
+    left: 9px;
+    bottom: 9px;
+    font-size: 8px;
+    gap: 6px;
+  }
+
+  .photo-gallery-footnote {
+    margin-top: 10px;
+  }
+
+
+  /* PERSPECTIVE */
+
+  .perspective-section {
+    padding-block: 80px;
+  }
+
+  .perspective-layout {
+    gap: 24px;
+  }
+
+  .perspective-photos {
+    gap: 10px;
+  }
+
+  .perspective-controls label {
+    padding: 9px 12px;
+    font-size: 10px;
+  }
+
+  .perspective-photo figcaption strong {
+    font-size: 12px;
+  }
+
+  .perspective-photo figcaption span {
+    font-size: 10px;
+  }
+
+  .perspective-expand {
+    top: 6px;
+    right: 6px;
+    width: 27px;
+    height: 27px;
+    font-size: 14px;
+  }
+
+
+  /* SKILLS */
+
+  .photo-skill {
+    grid-template-columns: 28px 1fr;
+    gap: 12px;
+    padding-block: 22px;
+  }
+
+  .photo-skill-tag {
+    grid-column: 2;
+    justify-self: start;
+    margin-top: 5px;
+  }
+
+
+  /* CONNECTION */
+
+  .photo-connection {
+    padding-block: 80px;
+  }
+
+
+  /* FOOTER */
+
+  .photography-page .site-footer {
+    flex-wrap: wrap;
+    padding-block: 25px;
+  }
+
+  .photography-page .site-footer span {
+    margin-left: 0;
+    width: 100%;
+  }
+
+}

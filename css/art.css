@@ -1,0 +1,772 @@
+/* =====================================================
+   ART PAGE
+   Uses the main portfolio's styles.css for:
+   fonts, colour variables, header, wordmark, nav,
+   buttons, section-shell, and responsive navigation.
+===================================================== */
+
+.art-page {
+  --art-surface: #f4f4f2;
+  --art-line: var(--line, #e7e7e4);
+  --art-ink: var(--ink, #171717);
+  --art-muted: var(--muted, #707070);
+  --art-sage: var(--sage, #87917d);
+  --art-sage-light: var(--sage-light, #e9ece5);
+  background: var(--white, #fff);
+  color: var(--art-ink);
+}
+
+.art-main {
+  overflow: hidden;
+}
+
+.art-page .site-header {
+  position: relative;
+  z-index: 10;
+}
+
+.art-intro {
+  min-height: 390px;
+  display: grid;
+  grid-template-columns: 1.05fr .75fr;
+  align-items: end;
+  gap: 80px;
+  padding-top: 86px;
+  padding-bottom: 82px;
+}
+
+.art-intro h1 {
+  margin: 18px 0 0;
+  font-family: var(--display, "Manrope", sans-serif);
+  font-size: clamp(48px, 7vw, 88px);
+  line-height: .98;
+  letter-spacing: -.065em;
+  font-weight: 700;
+}
+
+.art-intro h1 span {
+  color: var(--sage-dark, #596451);
+}
+
+.art-intro-copy {
+  max-width: 430px;
+  padding-bottom: 5px;
+}
+
+.art-intro-copy p {
+  color: var(--art-muted);
+  font-size: 15px;
+  line-height: 1.85;
+}
+
+.art-intro-copy .art-lead {
+  color: var(--art-ink);
+  font-size: 19px;
+  line-height: 1.55;
+  margin-bottom: 13px;
+}
+
+.art-back-link,
+.art-end a {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  margin-top: 24px;
+  padding-bottom: 5px;
+  border-bottom: 1px solid var(--art-sage);
+  font-size: 13px;
+  font-weight: 600;
+  transition: gap .2s ease, color .2s ease;
+}
+
+.art-back-link:hover,
+.art-end a:hover {
+  gap: 18px;
+  color: var(--sage-dark, #596451);
+}
+
+.art-work {
+  padding-top: 35px;
+  padding-bottom: 105px;
+}
+
+.art-section-heading,
+.print-work-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 40px;
+  margin-bottom: 38px;
+}
+
+.art-section-heading h2,
+.print-work-heading h3,
+.art-process h2 {
+  margin-top: 12px;
+  font-family: var(--display, "Manrope", sans-serif);
+  font-size: clamp(34px, 4.6vw, 58px);
+  line-height: 1.05;
+  letter-spacing: -.055em;
+  font-weight: 650;
+}
+
+.art-section-heading > p,
+.print-work-heading > p {
+  max-width: 370px;
+  color: var(--art-muted);
+  font-size: 14px;
+  line-height: 1.8;
+}
+
+.art-page .period {
+  color: var(--sage, #87917d);
+}
+
+.art-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, .85fr);
+  align-items: center;
+  gap: clamp(35px, 6vw, 78px);
+}
+
+.installation-gallery {
+  min-width: 0;
+}
+
+.installation-gallery input {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+}
+
+.installation-display {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  background: var(--art-surface);
+}
+
+.installation-display .view {
+  display: none;
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.installation-display .view img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+
+#exterior:checked ~ .installation-display .exterior,
+#interior:checked ~ .installation-display .interior,
+#collage:checked ~ .installation-display .collage,
+#structure:checked ~ .installation-display .structure {
+  display: block;
+  animation: artReveal .35s ease;
+}
+
+@keyframes artReveal {
+  from { opacity: .4; }
+  to { opacity: 1; }
+}
+
+.gallery-thumbnails {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.gallery-thumbnails label {
+  cursor: pointer;
+  min-width: 0;
+  padding-bottom: 7px;
+  border-bottom: 2px solid transparent;
+  opacity: .72;
+  transition: opacity .2s ease, border-color .2s ease;
+}
+
+.gallery-thumbnails label:hover {
+  opacity: 1;
+}
+
+.gallery-thumbnails img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 4;
+  object-fit: contain;
+  object-position: center;
+  background: var(--art-surface);
+}
+
+.gallery-thumbnails span {
+  display: block;
+  padding-top: 6px;
+  color: var(--art-muted);
+  font-size: 11px;
+  text-align: left;
+}
+
+#exterior:checked ~ .gallery-thumbnails label[for="exterior"],
+#interior:checked ~ .gallery-thumbnails label[for="interior"],
+#collage:checked ~ .gallery-thumbnails label[for="collage"],
+#structure:checked ~ .gallery-thumbnails label[for="structure"] {
+  border-color: var(--sage, #87917d);
+  opacity: 1;
+}
+
+#exterior:focus-visible ~ .gallery-thumbnails label[for="exterior"],
+#interior:focus-visible ~ .gallery-thumbnails label[for="interior"],
+#collage:focus-visible ~ .gallery-thumbnails label[for="collage"],
+#structure:focus-visible ~ .gallery-thumbnails label[for="structure"] {
+  outline: 2px solid var(--sage, #87917d);
+  outline-offset: 3px;
+}
+
+.art-feature-copy {
+  max-width: 470px;
+}
+
+.art-feature-copy h3 {
+  margin: 13px 0 20px;
+  font-family: var(--display, "Manrope", sans-serif);
+  font-size: clamp(38px, 4.5vw, 62px);
+  line-height: 1;
+  letter-spacing: -.06em;
+}
+
+.art-feature-copy h3 em,
+.print-work-heading h3 em,
+.art-process h2 em {
+  color: var(--sage-dark, #596451);
+  font-family: Georgia, serif;
+  font-weight: 400;
+}
+
+.art-feature-copy > p:not(.eyebrow) {
+  color: var(--art-muted);
+  font-size: 14px;
+  line-height: 1.9;
+  margin-bottom: 16px;
+}
+
+.art-feature-copy .art-skill-note {
+  margin-top: 24px;
+  padding: 15px 0 15px 17px;
+  border-left: 2px solid var(--sage, #87917d);
+}
+
+.art-skill-note strong {
+  color: var(--art-ink);
+  font-size: 12px;
+}
+
+.art-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 21px;
+  padding: 0;
+  list-style: none;
+}
+
+.art-tags li {
+  padding: 6px 11px;
+  border: 1px solid var(--art-line);
+  border-radius: 30px;
+  color: var(--art-muted);
+  font-size: 11px;
+}
+
+.print-work {
+  margin-top: 110px;
+  padding-top: 65px;
+  border-top: 1px solid var(--art-line);
+}
+
+.print-work-heading {
+  margin-bottom: 30px;
+}
+
+.print-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 32px 22px;
+  align-items: start;
+}
+
+.print-piece {
+  min-width: 0;
+  margin: 0;
+}
+
+.print-preview {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: #fff;
+}
+
+.print-preview > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  position: absolute;
+  inset: 0;
+  object-fit: contain;
+  object-position: center;
+}
+
+/* Show only the mount for photos photographed against the carpet.
+   These measured insets trim the background, not the printed artwork. */
+.artwork-mount {
+  display: block;
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: var(--mount-ratio);
+  min-width: 0;
+}
+
+.print-preview > .artwork-mount {
+  width: min(100%, calc(75% * var(--mount-ratio)));
+}
+
+.artwork-mount > img {
+  position: absolute;
+  display: block;
+  width: var(--mount-width);
+  height: auto;
+  max-width: none;
+  max-height: none;
+  left: var(--mount-left);
+  top: var(--mount-top);
+  margin: 0;
+}
+
+.print-piece figcaption {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding-top: 11px;
+}
+
+.print-piece figcaption strong {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.print-piece figcaption span {
+  color: var(--art-muted);
+  font-size: 11px;
+  line-height: 1.6;
+}
+
+.art-process {
+  background: var(--sage-light, #e9ece5);
+  padding: 82px 0;
+}
+
+.art-process-inner {
+  display: grid;
+  grid-template-columns: .85fr 1.15fr;
+  gap: 9vw;
+}
+
+.art-process h2 {
+  font-size: clamp(38px, 5vw, 62px);
+}
+
+.art-process-copy > p {
+  max-width: 620px;
+  color: #5f665a;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.skill-links {
+  margin-top: 30px;
+  border-top: 1px solid rgba(89, 100, 81, .22);
+}
+
+.skill-links > div {
+  display: grid;
+  grid-template-columns: 35px 1fr;
+  gap: 5px 14px;
+  padding: 17px 0;
+  border-bottom: 1px solid rgba(89, 100, 81, .22);
+}
+
+.skill-links span {
+  grid-row: span 2;
+  color: var(--sage-dark, #596451);
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+}
+
+.skill-links strong {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.skill-links p {
+  color: #62695e;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.art-process-copy .art-connection {
+  margin-top: 22px;
+  color: var(--sage-dark, #596451);
+  font-weight: 500;
+}
+
+.art-exhibition {
+  padding-top: 95px;
+  padding-bottom: 85px;
+}
+
+.exhibition-image {
+  margin: 0;
+}
+
+.exhibition-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  object-position: center;
+  background: var(--art-surface);
+}
+
+.exhibition-image figcaption {
+  margin-top: 11px;
+  color: var(--art-muted);
+  font-size: 11px;
+}
+
+.art-end {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 25px;
+  padding-top: 28px;
+  padding-bottom: 35px;
+  border-top: 1px solid var(--art-line);
+}
+
+.art-end > p {
+  color: var(--art-muted);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 1.2px;
+}
+
+.art-end a {
+  margin-top: 0;
+}
+
+.art-footer {
+  gap: 20px;
+}
+
+.art-footer .wordmark {
+  font-family: var(--display, "Manrope", sans-serif);
+}
+
+/* Align the main artwork and its description; keep thumbnails below
+   the primary image without affecting the vertical centering. */
+@media (min-width: 851px) {
+  .art-feature {
+    grid-template-rows: auto auto;
+    row-gap: 12px;
+    column-gap: clamp(35px, 6vw, 78px);
+    align-items: center;
+  }
+
+  .installation-gallery {
+    display: contents;
+  }
+
+  .installation-display {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
+  .gallery-thumbnails {
+    grid-column: 1;
+    grid-row: 2;
+    margin-top: 0;
+  }
+
+  .art-feature-copy {
+    grid-column: 2;
+    grid-row: 1;
+    align-self: center;
+  }
+
+  @supports (grid-template-rows: subgrid) {
+    .installation-gallery {
+      display: grid;
+      grid-template-rows: subgrid;
+      grid-template-columns: minmax(0, 1fr);
+      grid-column: 1;
+      grid-row: 1 / span 2;
+      row-gap: 12px;
+      align-self: stretch;
+      align-items: start;
+    }
+  }
+}
+
+@media (max-width: 850px) {
+  .art-intro {
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+  }
+
+  .art-feature {
+    grid-template-columns: 1fr;
+  }
+
+  .art-feature-copy {
+    max-width: 650px;
+  }
+
+  .art-process-inner {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+}
+
+@media (max-width: 650px) {
+  .art-intro {
+    min-height: auto;
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding-top: 58px;
+    padding-bottom: 55px;
+  }
+
+  .art-intro h1 {
+    font-size: clamp(47px, 13vw, 68px);
+  }
+
+  .art-intro-copy .art-lead {
+    font-size: 17px;
+  }
+
+  .art-work {
+    padding-bottom: 70px;
+  }
+
+  .art-section-heading,
+  .print-work-heading {
+    display: block;
+    margin-bottom: 25px;
+  }
+
+  .art-section-heading > p,
+  .print-work-heading > p {
+    margin-top: 14px;
+  }
+
+  .art-feature-copy h3 {
+    font-size: 46px;
+  }
+
+  .print-work {
+    margin-top: 75px;
+    padding-top: 45px;
+  }
+
+  .print-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px 14px;
+  }
+
+
+  .art-process {
+    padding: 60px 0;
+  }
+
+  .art-exhibition {
+    padding-top: 65px;
+    padding-bottom: 60px;
+  }
+
+
+  .art-end {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .art-footer {
+    flex-wrap: wrap;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .art-page *,
+  .art-page *::before,
+  .art-page *::after {
+    animation-duration: .01ms !important;
+    transition-duration: .01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+
+/* Enlarged artwork view */
+.art-zoom {
+  cursor: zoom-in;
+}
+
+.art-zoom:focus-visible {
+  outline: 2px solid var(--art-sage);
+  outline-offset: 3px;
+}
+
+.art-zoom-icon {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, .93);
+  color: var(--art-ink);
+  font-size: 23px;
+  font-weight: 400;
+  line-height: 1;
+  opacity: .85;
+  transition: opacity .2s ease, background .2s ease, color .2s ease;
+}
+
+.art-zoom:hover .art-zoom-icon,
+.art-zoom:focus-visible .art-zoom-icon {
+  opacity: 1;
+  background: var(--sage-dark, #596451);
+  color: #fff;
+}
+
+.art-lightbox {
+  position: fixed;
+  margin: auto;
+  inset: 0;
+  width: min(94vw, 1180px);
+  max-width: none;
+  max-height: none;
+  padding: 0;
+  border: 1px solid var(--art-line);
+  border-radius: 6px;
+  background: #fafaf8;
+  color: var(--art-ink);
+}
+
+.art-lightbox::backdrop {
+  background: rgba(19, 22, 18, .78);
+}
+
+.art-lightbox-inner {
+  height: min(90vh, 900px);
+  height: min(90dvh, 900px);
+  padding: clamp(12px, 2vw, 24px);
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  gap: 12px;
+}
+
+.art-lightbox-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.art-lightbox-header h2 {
+  margin: 0;
+  font-size: clamp(14px, 2vw, 20px);
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.art-lightbox-close {
+  flex: 0 0 40px;
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  border: 1px solid var(--art-line);
+  border-radius: 50%;
+  background: #fff;
+  font-size: 26px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.art-lightbox-close:focus-visible {
+  outline: 2px solid var(--art-sage);
+  outline-offset: 2px;
+}
+
+.art-lightbox-media {
+  min-width: 0;
+  min-height: 0;
+  display: grid;
+  place-items: center;
+  container-type: size;
+}
+
+.art-lightbox-media > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  max-height: 100%;
+  min-width: 0;
+  min-height: 0;
+  object-fit: contain;
+}
+
+/* The enlarged view uses the very same crop and never cuts off the mount. */
+.art-lightbox-media > .artwork-mount {
+  width: min(100%, calc((80vh - 70px) * var(--mount-ratio)));
+  width: min(100cqw, calc(100cqh * var(--mount-ratio)));
+}
+
+@media (max-width: 650px) {
+  .print-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px 14px;
+  }
+  .art-zoom-icon {
+    width: 28px;
+    height: 28px;
+    font-size: 19px;
+    bottom: 7px;
+    right: 7px;
+  }
+}
+
+@media (max-width: 370px) {
+  .print-grid {
+    grid-template-columns: 1fr;
+  }
+}
